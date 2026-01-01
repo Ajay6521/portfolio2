@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ajay C M | Software Developer Portfolio</title>
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --secondary: #2563eb;
+      --accent: #38bdf8;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #334155;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", "Segoe UI", sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* ---------- NAV ---------- */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: white;
+      border-bottom: 1px solid #e5e7eb;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      margin-left: 1.5rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: var(--secondary);
+    }
+
+    .logo {
+      font-weight: 700;
+      font-size: 1.2rem;
+      color: var(--secondary);
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 6rem 1.5rem 3rem;
+    }
+
+    h2 {
+      color: var(--primary);
+      margin-bottom: 1.5rem;
+      border-bottom: 3px solid var(--secondary);
+      display: inline-block;
+      padding-bottom: 0.3rem;
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      color: var(--primary);
+    }
+
+    .hero span {
+      color: var(--secondary);
+    }
+
+    .hero p {
+      margin-top: 1rem;
+      max-width: 650px;
+      font-size: 1.05rem;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 2rem;
+      padding: 0.8rem 1.8rem;
+      background: var(--secondary);
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    /* ---------- CARDS ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skill {
+      margin-bottom: 1rem;
+    }
+
+    .bar {
+      height: 8px;
+      background: #e5e7eb;
+      border-radius: 6px;
+      margin-top: 0.4rem;
+    }
+
+    .fill {
+      height: 100%;
+      background: var(--accent);
+      border-radius: 6px;
+    }
+
+    /* ---------- LINKS ---------- */
+    a.inline {
+      color: var(--secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a.inline:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 3rem 1rem;
+      margin-top: 4rem;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      margin: 0 0.5rem;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">Ajay C M</div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- ---------- INTRODUCTION ---------- -->
+<section class="hero">
+  <div>
+    <h1>Hi, I'm <span>Ajay C M</span></h1>
+    <p>
+      I am a software developer with a strong foundation in computer science and
+      a passion for building reliable, scalable, and user-focused applications.
+      I enjoy working with modern technologies, solving complex problems, and
+      continuously improving my skills. My career goal is to contribute to
+      impactful projects while growing as a full-stack developer.
+    </p>
+    <a href="#projects" class="btn">View My Projects</a>
+  </div>
+</section>
+
+<!-- ---------- SKILLS ---------- -->
+<section id="skills">
+  <h2>Technical Skills</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Advanced</h3>
+      <div class="skill">JavaScript<div class="bar"><div class="fill" style="width:90%"></div></div></div>
+      <div class="skill">Python<div class="bar"><div class="fill" style="width:85%"></div></div></div>
+      <div class="skill">Git & GitHub<div class="bar"><div class="fill" style="width:90%"></div></div></div>
+    </div>
+
+    <div class="card">
+      <h3>Intermediate</h3>
+      <div class="skill">Java<div class="bar"><div class="fill" style="width:70%"></div></div></div>
+      <div class="skill">React<div class="bar"><div class="fill" style="width:80%"></div></div></div>
+      <div class="skill">Django<div class="bar"><div class="fill" style="width:70%"></div></div></div>
+    </div>
+
+    <div class="card">
+      <h3>Beginner</h3>
+      <div class="skill">Docker<div class="bar"><div class="fill" style="width:55%"></div></div></div>
+      <div class="skill">AWS<div class="bar"><div class="fill" style="width:45%"></div></div></div>
+      <div class="skill">Kubernetes<div class="bar"><div class="fill" style="width:35%"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ---------- PROJECTS ---------- -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Task Management System</h3>
+      <p>Full-stack application for managing tasks with authentication and APIs.</p>
+      <p><b>Tech:</b> React, Node.js, MongoDB</p>
+      <p><b>Role:</b> Full-Stack Developer</p>
+      <a class="inline" href="#">GitHub</a> | <a class="inline" href="#">Live Demo</a>
+    </div>
+
+    <div class="card">
+      <h3>E-Commerce Platform</h3>
+      <p>Responsive product catalog with cart and order handling.</p>
+      <p><b>Tech:</b> React, Redux, REST API</p>
+      <p><b>Role:</b> Frontend Developer</p>
+      <a class="inline" href="#">GitHub</a>
+    </div>
+
+    <div class="card">
+      <h3>Blog Platform</h3>
+      <p>Secure blogging system with markdown editor.</p>
+      <p><b>Tech:</b> Django, PostgreSQL</p>
+      <p><b>Role:</b> Backend Developer</p>
+      <a class="inline" href="#">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<!-- ---------- EXPERIENCE ---------- -->
+<section id="experience">
+  <h2>Work Experience</h2>
+
+  <div class="card">
+    <h3>Junior Software Developer – Tech Solutions</h3>
+    <p><em>2024 – Present</em></p>
+    <ul>
+      <li>Developed and maintained full-stack features</li>
+      <li>Collaborated in agile teams and code reviews</li>
+      <li>Improved performance and deployment workflows</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ---------- EDUCATION ---------- -->
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <p><b>Bachelor of Computer Science</b></p>
+    <p>XYZ University — 2025</p>
+    <p>Certification: AWS Cloud Practitioner</p>
+  </div>
+</section>
+
+<!-- ---------- OPEN SOURCE ---------- -->
+<section>
+  <h2>Open Source Contributions</h2>
+  <div class="card">
+    <p>
+      Contributor to open-source tools — bug fixes, documentation,
+      and feature enhancements.
+    </p>
+    <a class="inline" href="#">View Contributions</a>
+  </div>
+</section>
+
+<!-- ---------- BLOG ---------- -->
+<section>
+  <h2>Blog & Articles</h2>
+  <div class="card">
+    <ul>
+      <li><a class="inline" href="#">Understanding REST APIs</a></li>
+      <li><a class="inline" href="#">Getting Started with React Hooks</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ---------- CONTACT ---------- -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: ajaycm.dev@example.com</p>
+    <p>
+      <a class="inline" href="#">GitHub</a> |
+      <a class="inline" href="#">LinkedIn</a>
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p>
+    Interested in working together or discussing opportunities?
+    Let’s connect and build something impactful.
+  </p>
+</footer>
+
+</body>
+</html>
